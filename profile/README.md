@@ -1,12 +1,12 @@
-# Autoimmune Support Club (AISC)
+# Autoimmune Support Club (AuSo)
 
-**Autoimmune Support Club (AISC)** is a patient-focused community working to make life with autoimmune and chronic illness a little less isolating, confusing, and dismissive.
+**Autoimmune Support Club (AuSo)** (Formerly AISC) is a patient-focused community working to make life with autoimmune and chronic illness a little less isolating, confusing, and dismissive.
 
-We started AISC on **September 21, 2024**, founded by **Angel P. and Abdul Aleem Jaseer**.
+We started AuSo on **September 21, 2024**, founded by **Angel P. and Abdul Aleem Jaseer**.
 
 What began as a small idea has grown considerably since then, into a community, a volunteer network, and a growing body of work focused on **patient experiences, autoimmune awareness, healthcare education, advocacy and innovation**.
 
-## Why AISC exists
+## Why AuSo exists
 
 Living with an autoimmune or chronic illness is not only about symptoms, tests, and treatment.
 
@@ -20,7 +20,7 @@ We want to create spaces where patients can share their experiences, learn from 
 
 ## What we work on
 
-AISC brings together students, patients, volunteers, researchers, designers, writers, developers, and people who simply care about improving patient experiences.
+AuSo Club/AISC brings together students, patients, volunteers, researchers, designers, writers, developers, and people who simply care about improving patient experiences.
 
 Our work includes:
 
@@ -39,7 +39,7 @@ We are especially interested in the parts of healthcare that are often discussed
 
 ## A growing community
 
-Since September 2024, AISC has continued to grow through the contributions of patients, volunteers, healthcare professionals, students, writers, designers, developers, and supporters from different backgrounds.
+Since September 2024, AUSO/AISC has continued to grow through the contributions of patients, volunteers, healthcare professionals, students, writers, designers, developers, and supporters from different backgrounds.
 
 Every contribution helps us build something bigger than a support group.
 
@@ -47,7 +47,7 @@ We are building a place where **patient experience can become knowledge, knowled
 
 ## Our approach
 
-AISC is patient-focused, but we do not see patients and healthcare professionals as opposing sides.
+AUSO is patient-focused, but we do not see patients and healthcare professionals as opposing sides.
 
 We believe better healthcare requires better communication between both.
 
@@ -72,7 +72,7 @@ Not everything we do lives in code, but technology is one of the ways we can tur
 
 ## Get involved
 
-AISC is built by people who contribute their time and skills.
+AUSO is built by people who contribute their time and skills.
 
 We have VOLUNTEER opportunities across areas such as:
 
@@ -105,7 +105,7 @@ Something practical, collaborative, and genuinely useful to the people it is mea
 
 ### Organisation
 
-**Autoimmune Support Club (AISC)**
+**Autoimmune Support Club (Auso)(Formerly AISC)**
 
 ### Focus
 
